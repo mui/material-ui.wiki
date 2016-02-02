@@ -35,7 +35,7 @@ There is some reasonably standard wording across the property docs. You don't ha
 
 #### Callback signature
 
-Function properties can have the parameters they pass the the callback documented using the @ param tag.
+The @ param tag is used to document the parameters a function properties passes to the callback.
 
 ```js
 /**
@@ -49,6 +49,8 @@ Function properties can have the parameters they pass the the callback documente
  */
 onRequestClose: React.PropTypes.func.isRequired,
 ```
+
+If a callback receives multiple parameters, add one @param tag per parameter, in the order they are returned to the callback.
 
 #### Internal properties
 
