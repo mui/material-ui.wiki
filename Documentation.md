@@ -7,9 +7,9 @@ Where a property has the same or similar function to another component, please u
 
 #### Property description
 
-Component property documentation is created automatically from comments in the source code, and from the attributes such as `React.PropTypes`. Required properties will automatically be marked as such.
+Component property documentation is created automatically from comments in the source code, and from the attributes such as `React.PropTypes`. Required properties will automatically be marked as such in the generated documentation.
 
-Comments take this form, before the `React.PropTypes` declaration:
+Comments take this form, before the `React.PropTypes` declaration (note the double **):
 
 ```js
 /**
@@ -18,18 +18,37 @@ Comments take this form, before the `React.PropTypes` declaration:
 className: React.PropTypes.string,
 ```
 
+The text of the comment is treated as Markdown. References to a `componentName` or `property` should be wrapped in backticks, highlighting can be used if appropriate, and links to other parts of the documentation or external resources are possible.
+
 ##### Description wording
 
 There is some reasonably standard wording across the property docs. You don't have to stick to it religiously if there's a better way to express the purpose of a particular property (and we haven't been so good at enforcing it on new components and props, so you'll see some variation in places), but please use it where appropriate:
 
-`arrayOf` "An array of ..."
-`bool` "If true, ..." (where default is false, or vice versa)
-`element` "This is the ... to be displayed ..."
-`function` "Callback function that is fired when ..."
-`object` (style objects) "Override the inline-styles of ..."
-`number` Description varies - try and follow a relevant equivalent property from another component.
-`string` (className) "The css class name of ..." 
-`string` (other) Description varies - try and follow a relevant equivalent property from another component.
+- `arrayOf` "An array of ..."
+- `bool` "If true, ..." (where default is false, or vice versa)
+- `element` "This is the ... to be displayed ..."
+- `function` "Callback function that is fired when ..."
+- `object` (style objects) "Override the inline-styles of ..."
+- `number` Description varies - try and follow a relevant equivalent property from another component.
+- `string` (className) "The css class name of ..." 
+- `string` (other) Description varies - try and follow a relevant equivalent property from another component.
+
+#### Callback signature
+
+Function properties can have the parameters they pass the the callback documented using the @ param tag.
+
+```js
+/**
+ * Fired when the `Snackbar` is requested to be closed by a click outside the `Snackbar`, or after the
+ * `autoHideDuration` timer expires.
+ *
+ * The `reason` parameter can optionally be used to control the response to `onRequestClose`,
+ * for example ignoring `clickaway`.
+ *
+ * @param {string} reason Can be:`"timeout"` (`autoHideDuration` expired) or: `"clickaway"`
+ */
+onRequestClose: React.PropTypes.func.isRequired,
+```
 
 #### Internal properties
 
