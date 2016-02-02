@@ -48,7 +48,7 @@ When a property is deprecated, it will be marked as such in the docs with a stri
 
 To deprecate a property, add:
 
-```
+```js
 import deprecated from '../utils/deprecatedPropType';
 ```
 to the component source.
