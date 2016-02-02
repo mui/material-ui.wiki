@@ -1,6 +1,4 @@
 
-## Writing documentation
-
 ### Documenting properties
 
 #### Property Naming
