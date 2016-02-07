@@ -25,7 +25,7 @@ The text of the comment is treated as Markdown. References to a `componentName` 
 There is some reasonably standard wording across the property docs. You don't have to stick to it religiously if there's a better way to express the purpose of a particular property (and we haven't been so good at enforcing it on new components and props, so you'll see some variation in places), but please use it where appropriate:
 
 - `arrayOf` "An array of ..."
-- `bool` "If true, ..." (where default is false, or vice versa)
+- `bool` "If true, ..."
 - `element` "This is the ... to be displayed ..."
 - `function` "Callback function that is fired when ..."
 - `object` (style objects) "Override the inline-styles of ..."
@@ -74,7 +74,7 @@ import deprecated from '../utils/deprecatedPropType';
 ```
 to the component source.
 
-Wrap the the `PropType` with deprecated:
+Wrap the the `PropType` with the `deprecated` function:
 
 ```js
 /**
