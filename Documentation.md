@@ -87,3 +87,5 @@ Wrap the the `PropType` with the `deprecated` function:
 
 The description should describe the alternate implementation.
 
+Remove the deprecated property from `getDefaultProps()` otherwise the warning will fire 
+each time the component is mounted, as the default `PropTypes` are also checked.
