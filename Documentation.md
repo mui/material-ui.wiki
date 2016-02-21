@@ -35,7 +35,7 @@ There is some reasonably standard wording across the property docs. You don't ha
 
 #### Callback signature
 
-The `@param` tag is used to document the parameters a function properties passes to the callback.
+The `@param` tag is used to document the parameters a function property passes to the callback.
 
 ```js
 /**
