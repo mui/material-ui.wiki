@@ -52,6 +52,34 @@ onRequestClose: React.PropTypes.func.isRequired,
 
 If a callback receives multiple parameters, add one @param tag per parameter, in the order they are returned to the callback.
 
+The `@returns` tag is used to describe the return value expected, if any.
+
+Example for `@returns` with a description: 
+
+```javascript
+ /**
+  * Callback function used to determine the filter of the auto complete.
+  *
+  * @param {string} searchText The text to search for within `dataSource`.
+  * @param {string} key `dataSource` element, or `text` property on that element if it's not a string.
+  * @returns {boolean} `true` indicates the auto complete list will include `key` when the input is `searchText`.
+  */
+ filter: React.PropTypes.func,
+```
+
+The description is optional:
+
+```js
+ /**
+  * Callback function used to determine the filter of the auto complete.
+  *
+  * @param {string} searchText The text to search for within `dataSource`.
+  * @param {string} key `dataSource` element, or `text` property on that element if it's not a string.
+  * @returns {boolean}
+  */
+ filter: React.PropTypes.func,
+```
+
 #### Internal properties
 
 Certain components will have properties that are not intended for public use, for example properties that are controlled by a parent component. These can be hidden from the documentation by adding the `@ignore` tag.
