@@ -27,7 +27,7 @@ There is some reasonably standard wording across the property docs. You don't ha
 - `arrayOf` "An array of ..."
 - `bool` "If true, ..."
 - `element` "This is the ... to be displayed ..."
-- `function` "Callback function that is fired when ..."
+- `function` "Callback function fired when ..."
 - `object` (style objects) "Override the inline-styles of ..."
 - `number` Description varies - try and follow a relevant equivalent property from another component.
 - `string` (className) "The css class name of ..." 
@@ -39,8 +39,8 @@ The `@param` tag is used to document the parameters a function property passes t
 
 ```js
 /**
- * Fired when the `Snackbar` is requested to be closed by a click outside the `Snackbar`, or after the
- * `autoHideDuration` timer expires.
+ * Callback function fired when the `Snackbar` is requested to be closed by a click outside the `Snackbar`, 
+ * or after the `autoHideDuration` timer expires.
  *
  * The `reason` parameter can optionally be used to control the response to `onRequestClose`,
  * for example ignoring `clickaway`.
