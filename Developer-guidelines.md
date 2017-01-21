@@ -12,6 +12,9 @@ Basically, we are applying those three rules in that specific order of priority:
 2. When we need limited children composition, providing explicit property is making the implementation simpler and more performant. For instance, the `<Tab />` takes an `icon` and a `label` property.
 3. API consistency matters.
 
+## Prop naming
+
+TBC
 
 # React
 
